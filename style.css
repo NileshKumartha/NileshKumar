@@ -1,5 +1,6 @@
 h1{
     text-align:center;
+    text-content:center;
 }
 .about-container {
     display: flex;
