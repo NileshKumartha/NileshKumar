@@ -1,0 +1,18 @@
+.about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin: 20px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.profile-image img {
+    width: 220px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
