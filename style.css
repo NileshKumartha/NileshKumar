@@ -1,5 +1,6 @@
 .h1{
-    text-align:centre}
+    text-align:centre
+}
 .about-container {
     display: flex;
     justify-content: space-between;
